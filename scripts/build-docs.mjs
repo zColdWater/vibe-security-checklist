@@ -162,7 +162,7 @@ const html = `<!doctype html>
       <a href="#checklist">12-Point Checklist</a>
       <a href="https://zcoldwater.github.io/launch-audit-reports/vibe-security-2026/" target="_blank" rel="noopener">2026 Benchmark Study</a>
       <a href="https://github.com/zColdWater/vibe-security-checklist" target="_blank" rel="noopener">GitHub (MIT)</a>
-      <a class="btn btn-pri btn-sm" href="https://api.shipbastion.com/go/gumroad/vibeshield" target="_blank" rel="noopener">Launch Special: $2 (was $9)</a>
+      <a class="btn btn-pri btn-sm" href="https://shipbastion.com/#pricing" target="_blank" rel="noopener">Launch Special: $2 (was $9)</a>
     </nav>
   </div></header>
 
@@ -181,7 +181,7 @@ const html = `<!doctype html>
           <button type="button" class="chip v-chip" data-u="https://supabase.com">supabase.com</button>
           <button type="button" class="chip v-chip" data-u="https://vercel.com">vercel.com</button>
           <button type="button" class="chip v-chip" data-u="https://linear.app">linear.app</button>
-          <span style="margin-left:auto"><a href="https://api.shipbastion.com/go/gumroad/vibeshield" target="_blank" rel="noopener" style="font-weight:700">Launch Special: $2 once (was <s>$9</s>)</a> &middot; <a href="https://api.shipbastion.com/go/gumroad/launch-stack" target="_blank" rel="noopener" style="font-weight:700">All 3 Tools $5</a></span>
+          <span style="margin-left:auto"><a href="https://shipbastion.com/#pricing" target="_blank" rel="noopener" style="font-weight:700">Launch Special: $2 once (was <s>$9</s>)</a> &middot; <a href="https://shipbastion.com/#pricing" target="_blank" rel="noopener" style="font-weight:700">All 3 Tools $5</a></span>
         </div>
         <div style="margin-top:12px;padding:10px 12px;border-radius:9px;background:#0f172a;color:#e2e8f0;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;font:12.5px/1.45 ui-monospace,SFMono-Regular,Menlo,monospace">
           <span><span style="color:#5eead4;font-weight:700">Zero-install CLI:</span> <code id="vscCliCmd">curl -fsSL https://shipbastion.com/cli.sh | sh -s -- yoursite.com</code></span>
@@ -198,7 +198,7 @@ const html = `<!doctype html>
         <div id="vscOut" class="res-box"></div>
       </div>
       <div class="acts">
-        <a class="btn btn-dark btn-sm" href="https://api.shipbastion.com/go/gumroad/vibeshield" target="_blank" rel="noopener">Unlock Exact Code Fixes — $2 Once (was $9)</a>
+        <a class="btn btn-dark btn-sm" href="https://shipbastion.com/#pricing" target="_blank" rel="noopener">Unlock Exact Code Fixes — $2 Once (was $9)</a>
         <a class="btn btn-sm" href="#configs">Jump to 8 MIT Configs</a>
         <a class="btn btn-sm" href="#checklist">12-Point Checklist</a>
         <a class="btn btn-sm" href="https://github.com/zColdWater/vibe-security-checklist" target="_blank" rel="noopener">GitHub Repo (MIT)</a>
@@ -236,8 +236,8 @@ const html = `<!doctype html>
         <span style="color:var(--ink2);font-size:14px">One-time perpetual browser unlock with 14-day refund guarantee (zero recurring monthly fee). Complete Suite unlocks <strong>VibeShield + InboxShield + CiteReady</strong>; <strong>BrandShield</strong> stays 100% Free Forever.</span>
       </div>
       <div style="display:flex;flex-direction:column;gap:8px;min-width:250px">
-        <a class="btn btn-dark" href="https://api.shipbastion.com/go/gumroad/vibeshield" target="_blank" rel="noopener">Unlock VibeShield — $2 (was $9)</a>
-        <a class="btn btn-pri" href="https://api.shipbastion.com/go/gumroad/launch-stack" target="_blank" rel="noopener">Complete 3-App Suite — $5 (was $29)</a>
+        <a class="btn btn-dark" href="https://shipbastion.com/#pricing" target="_blank" rel="noopener">Unlock VibeShield — $2 (was $9)</a>
+        <a class="btn btn-pri" href="https://shipbastion.com/#pricing" target="_blank" rel="noopener">Complete 3-App Suite — $5 (was $29)</a>
       </div>
     </div>
   </main>
@@ -373,7 +373,7 @@ const html = `<!doctype html>
     function lv(){fl();v=0;if(N()-la>1000){la=N();tx("leave");}}
     W.opTrack=function(ev){if(ev in c)c[ev]++;tx(ev);};
     W.addEventListener("scroll",us,{passive:true});D.addEventListener("visibilitychange",function(){if(D.hidden)lv();else v=N();});W.addEventListener("pagehide",lv);
-    D.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest("a[href]"):null;if(!a)return;var h=a.getAttribute("href")||"";if(h.indexOf("/go/gumroad")!==-1||h.indexOf("/checkout/")!==-1)W.opTrack("paywall");else if(h.indexOf("appwrite.network")!==-1)W.opTrack("outbound");});
+    D.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest("a[href]"):null;if(!a)return;var h=a.getAttribute("href")||"";if(h.indexOf("#pricing")!==-1||h.indexOf("/checkout/")!==-1)W.opTrack("paywall");else if(h.indexOf("shipbastion.com")!==-1)W.opTrack("outbound");});
     tx("pageview");
   })();
   </script>
@@ -384,6 +384,6 @@ fs.mkdirSync(DOCS, { recursive: true });
 fs.writeFileSync(path.join(DOCS, "index.html"), html);
 fs.writeFileSync(path.join(DOCS, "robots.txt"), `User-agent: *\nAllow: /\n\nUser-agent: GPTBot\nAllow: /\n\nUser-agent: OAI-SearchBot\nAllow: /\n\nUser-agent: ClaudeBot\nAllow: /\n\nUser-agent: PerplexityBot\nAllow: /\n\nSitemap: ${BASE_URL}/sitemap.xml\n`);
 fs.writeFileSync(path.join(DOCS, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url><loc>${BASE_URL}/</loc><lastmod>${TODAY}</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>\n  <url><loc>${BASE_URL}/llms.txt</loc><lastmod>${TODAY}</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>\n</urlset>\n`);
-fs.writeFileSync(path.join(DOCS, "llms.txt"), `# Vibe Security Checklist (MIT) — Pre-Launch Hardening & Live Scanner\n\n> Open-source MIT pre-launch security checklist, 8 copy-paste production configs (Vercel, Next.js, Netlify, Cloudflare Workers, Nginx, Supabase RLS, Firebase Rules, Cursor .mdc), zero-dependency local bundle secret scanner, and live VibeShield v7.0 passive web app audit.\n\n- Interactive Checklist & Live Scanner: ${BASE_URL}/\n- GitHub Repository (MIT): https://github.com/zColdWater/vibe-security-checklist\n- 2026 Empirical Benchmark Study (55 Live AI Apps): https://zcoldwater.github.io/launch-audit-reports/vibe-security-2026/\n- VibeShield v7.0 ($2 Launch Special, was $9): https://shipbastion.com\n- OmniForge Complete Suite ($5 Launch Special, was $29): https://api.shipbastion.com/go/gumroad/launch-stack\n`);
+fs.writeFileSync(path.join(DOCS, "llms.txt"), `# Vibe Security Checklist (MIT) — Pre-Launch Hardening & Live Scanner\n\n> Open-source MIT pre-launch security checklist, 8 copy-paste production configs (Vercel, Next.js, Netlify, Cloudflare Workers, Nginx, Supabase RLS, Firebase Rules, Cursor .mdc), zero-dependency local bundle secret scanner, and live VibeShield v7.0 passive web app audit.\n\n- Interactive Checklist & Live Scanner: ${BASE_URL}/\n- GitHub Repository (MIT): https://github.com/zColdWater/vibe-security-checklist\n- 2026 Empirical Benchmark Study (55 Live AI Apps): https://zcoldwater.github.io/launch-audit-reports/vibe-security-2026/\n- VibeShield v7.0 ($2 Launch Special, was $9): https://shipbastion.com\n- OmniForge Complete Suite ($5 Launch Special, was $29): https://shipbastion.com/#pricing\n`);
 fs.writeFileSync(path.join(DOCS, `${INDEXNOW_KEY}.txt`), INDEXNOW_KEY);
 console.log(`Built docs/index.html (${html.length} B), IndexNow key: ${INDEXNOW_KEY}`);

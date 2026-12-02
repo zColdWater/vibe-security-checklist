@@ -49,7 +49,7 @@ node scripts/check-bundle-secrets.mjs ./public
 ```
 
 ### 3. Inspect in your browser (Zero Signup)
-- **[VibeShield v7.0 Live Scanner](https://shipbastion.com)** (free 6-phase scan, zero signup; optional **`$2` Launch Special** one-time unlock — was ~~`$9`~~ — reveals exact line locations and tailored 5-platform remediation scripts; or **`$5`** for the [Complete 3-App Suite](https://api.shipbastion.com/go/gumroad/launch-stack), was ~~`$29`~~).
+- **[VibeShield v7.0 Live Scanner](https://shipbastion.com)** (free 6-phase scan, zero signup; optional **`$2` Launch Special** one-time unlock — was ~~`$9`~~ — reveals exact line locations and tailored 5-platform remediation scripts; or **`$5`** for the [Complete 3-App Suite](https://shipbastion.com/#pricing), was ~~`$29`~~).
 
 ---
 
